@@ -1,0 +1,235 @@
+@import "tailwindcss";
+
+@theme {
+
+    /* Colors */
+
+    --color-primary: #DC5863;
+    --color-secondary: #1D3551;
+    --color-background: #FFF7F7;
+    --color-card: #FFFFFF;
+    --color-border: #E9E9E9;
+    --color-black: #1E1E1E;
+
+    /* Fonts */
+
+    --font-heading: "Editor's Note", serif;
+    --font-body: "Plus Jakarta Sans", sans-serif;
+
+    /* Typography */
+
+    --text-display: 4.5rem;
+    --text-display--line-height: 5rem;
+
+    --text-heading: 2.5rem;
+    --text-heading--line-height: 3rem;
+
+    --text-subheading: 1.25rem;
+    --text-subheading--line-height: 1.75rem;
+
+    --text-body: 1rem;
+    --text-body--line-height: 1.75rem;
+
+    --text-small: .875rem;
+    --text-small--line-height: 1.5rem;
+
+    /* Breakpoints */
+
+    --breakpoint-sm: 37.5rem;   /* 600px */
+    --breakpoint-md: 48rem;     /* 768px */
+    --breakpoint-lg: 64rem;     /* 1024px */
+    --breakpoint-xl: 80rem;     /* 1280px */
+    --breakpoint-2xl: 96rem;    /* 1536px */
+}
+
+
+@font-face {
+    font-family: "Editor's Note";
+    src: url("../../assets/fonts/Heading/Editor'sNote-Regular.otf") format("opentype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Editor's Note";
+    src: url("../../assets/fonts/Heading/Editor'sNote-Medium.otf") format("opentype");
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Editor's Note";
+    src: url("../../assets/fonts/Heading/Editor'sNote-Semibold.otf") format("opentype");
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Editor's Note";
+    src: url("../../assets/fonts/Heading/Editor'sNote-Bold.otf") format("opentype");
+    font-weight: 700;
+    font-style: normal;
+}
+/* Tipografi Setting */
+@utility heading {
+    @apply font-heading font-semibold text-heading leading-7 lg:text-[2.5rem] lg:leading-[3rem];
+}
+
+@utility display {
+    @apply font-heading font-bold text-[2.5rem] leading-[3rem] lg:text-[4.5rem] lg:leading-[5rem];
+}
+
+@utility section-title {
+
+    @apply flex items-center justify-center gap-4 lg:gap-8;
+
+}
+
+@utility section-divider {
+
+    @apply h-px flex-1 bg-secondary;
+
+}
+
+@utility section-heading {
+
+    @apply font-heading font-semibold text-secondary
+    text-[20px] leading-7
+    lg:text-[40px] lg:leading-[48px]
+    whitespace-nowrap;
+
+}
+
+@layer base {
+
+    body {
+        font-family: var(--font-body);
+    }
+
+}
+
+@layer utilities {
+
+    .container-custom {
+        width: 100%;
+        max-width: 1200px;
+        margin-inline: auto;
+        padding-inline: clamp(1rem, 4vw, 2rem);
+    }
+
+}
+
+@utility btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-body text-sm font-medium transition-all duration-300;
+}
+
+@utility btn-primary {
+    @apply btn bg-primary text-white hover:bg-primary/90;
+}
+
+@utility btn-secondary {
+    @apply btn border border-secondary text-secondary hover:bg-white/40;
+}
+
+/* Card */
+@utility feature-card {
+    @apply w-full
+    h-[218px]
+    lg:h-[340px]
+    rounded-3xl
+    bg-white
+    p-4
+    flex
+    flex-col
+    shadow-[0_8px_30px_rgba(0,0,0,0.08)];
+}
+
+@utility feature-card__icon {
+
+    @apply size-[54px];
+
+}
+
+@utility feature-card__content {
+    @apply mt-4 flex flex-col flex-1;
+}
+
+@utility feature-card__title {
+
+    @apply font-heading
+    font-semibold
+    text-[20px]
+    leading-7
+    text-secondary;
+
+}
+
+@utility feature-card__description {
+    @apply mt-2
+    font-body
+    font-normal
+
+    text-[12px]
+    leading-5
+
+    lg:text-[16px]
+    lg:leading-7
+
+    text-secondary/70;
+
+}
+
+/* NAVBAR */
+@layer components {
+
+    .nav-link{
+
+        @apply relative
+        text-white/70
+
+        text-sm
+        lg:text-xl
+
+        font-medium
+
+        transition-all
+        duration-300;
+
+    }
+
+    .nav-link:hover{
+
+        @apply text-white;
+
+    }
+
+    .nav-link.active{
+
+        @apply text-white font-semibold;
+
+    }
+
+    .nav-link.active::after{
+
+        content:"";
+
+        @apply absolute
+        left-0
+        -bottom-2
+
+        w-full
+
+        h-[2px]
+
+        rounded-full
+
+        bg-white;
+
+    }
+
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
