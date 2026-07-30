@@ -626,9 +626,6 @@
   .text-\[32px\] {
     font-size: 32px;
   }
-  .text-\[40px\] {
-    font-size: 40px;
-  }
   .leading-\[100\%\] {
     --tw-leading: 100%;
     line-height: 100%;
@@ -688,9 +685,29 @@
     -webkit-backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
     backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
   }
-  @media (width >= 48rem) {
-    .md\:hidden {
+  @media (width >= 37.5rem) {
+    .sm\:hidden {
       display: none;
+    }
+    .sm\:w-\[550px\] {
+      width: 550px;
+    }
+    .sm\:w-\[600\] {
+      width: 600;
+    }
+    .sm\:w-\[600px\] {
+      width: 600px;
+    }
+    .sm\:w-full {
+      width: 100%;
+    }
+  }
+  @media (width >= 48rem) {
+    .md\:w-full {
+      width: 100%;
+    }
+    .md\:opacity-0 {
+      opacity: 0%;
     }
     .md\:opacity-100 {
       opacity: 100%;
