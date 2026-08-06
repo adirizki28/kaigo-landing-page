@@ -135,7 +135,7 @@
 @utility feature-card {
     @apply w-full
     h-[218px]
-    lg:h-[340px]
+    lg:h-[380px]
     rounded-3xl
     bg-white
     p-4

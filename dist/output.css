@@ -38,6 +38,8 @@
     --color-background: #FFF7F7;
     --font-heading: "Editor's Note", serif;
     --font-body: "Plus Jakarta Sans", sans-serif;
+    --text-heading: 2.5rem;
+    --text-heading--line-height: 3rem;
     --text-body: 1rem;
     --text-body--line-height: 1.75rem;
   }
@@ -206,6 +208,9 @@
   .sticky {
     position: sticky;
   }
+  .inset-0 {
+    inset: 0px;
+  }
   .top-0 {
     top: 0px;
   }
@@ -277,6 +282,9 @@
   .mt-6 {
     margin-top: calc(var(--spacing) * 6);
   }
+  .mt-20 {
+    margin-top: calc(var(--spacing) * 20);
+  }
   .mt-\[175px\] {
     margin-top: 175px;
   }
@@ -297,7 +305,7 @@
     --tw-shadow: 0 8px 30px var(--tw-shadow-color, rgba(0,0,0,0.08));
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
     @media (width >= 64rem) {
-      height: 340px;
+      height: 380px;
     }
   }
   .btn-secondary {
@@ -464,9 +472,6 @@
   .gap-10 {
     gap: calc(var(--spacing) * 10);
   }
-  .gap-\[100px\] {
-    gap: 100px;
-  }
   .overflow-hidden {
     overflow: hidden;
   }
@@ -565,6 +570,22 @@
     font-weight: var(--font-weight-semibold);
     color: var(--color-secondary);
   }
+  .heading {
+    font-family: var(--font-heading);
+    font-size: var(--text-heading);
+    line-height: var(--tw-leading, var(--text-heading--line-height));
+    --tw-leading: calc(var(--spacing) * 7);
+    line-height: calc(var(--spacing) * 7);
+    --tw-font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold);
+    @media (width >= 64rem) {
+      font-size: 2.5rem;
+    }
+    @media (width >= 64rem) {
+      --tw-leading: 3rem;
+      line-height: 3rem;
+    }
+  }
   .font-heading {
     font-family: var(--font-heading);
   }
@@ -585,6 +606,10 @@
   .leading-\[110\%\] {
     --tw-leading: 110%;
     line-height: 110%;
+  }
+  .leading-\[120\%\] {
+    --tw-leading: 120%;
+    line-height: 120%;
   }
   .leading-relaxed {
     --tw-leading: var(--leading-relaxed);
